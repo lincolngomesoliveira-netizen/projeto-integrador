@@ -1,0 +1,162 @@
+{
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #eef2f7;
+  color: #1e293b;
+  line-height: 1.6;
+}
+
+.cabecalho {
+  background-color: #0b2545;
+  color: #ffffff;
+  text-align: center;
+  padding: 32px 16px;
+  border-bottom: 5px solid #d4af37;
+}
+
+.etiqueta {
+  background-color: #d4af37;
+  color: #0b2545;
+  font-weight: bold;
+  font-size: 13px;
+  padding: 4px 12px;
+  border-radius: 20px;
+}
+
+.cabecalho h1 {
+  margin-top: 14px;
+  font-size: 26px;
+}
+
+.cabecalho p {
+  margin-top: 6px;
+  color: #cbd5e1;
+}
+
+.menu {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.menu a {
+  background-color: #13315c;
+  color: #ffffff;
+  text-decoration: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  font-weight: bold;
+  font-size: 14px;
+  border: 1px solid #d4af37;
+}
+
+.menu a:hover {
+  background-color: #d4af37;
+  color: #0b2545;
+}
+
+.conteudo {
+  max-width: 900px;
+  margin: 24px auto;
+  padding: 0 16px;
+}
+
+.cartao {
+  background-color: #ffffff;
+  padding: 24px;
+  margin-bottom: 24px;
+  border-radius: 10px;
+  border-left: 6px solid #0b2545;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.cartao h2 {
+  color: #0b2545;
+  margin-bottom: 12px;
+  border-bottom: 2px solid #e2e8f0;
+  padding-bottom: 6px;
+}
+
+.cartao h3 {
+  color: #13315c;
+  margin: 14px 0 8px 0;
+}
+
+.cartao p, .cartao li {
+  margin-bottom: 8px;
+}
+
+.cartao ul, .cartao ol {
+  margin-left: 22px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 16px 0;
+}
+
+th, td {
+  border: 1px solid #cbd5e1;
+  padding: 10px;
+  text-align: center;
+}
+
+th {
+  background-color: #0b2545;
+  color: #ffffff;
+}
+.grade-dupla {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin-top: 12px;
+}
+
+.caixa-interna {
+  background-color: #f8fafc;
+  border: 1px solid #cbd5e1;
+  border-top: 4px solid #d4af37;
+  border-radius: 8px;
+  padding: 16px;
+}
+.moldura-foto {
+  margin-top: 18px;
+  text-align: center;
+}
+.moldura-foto img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+  border: 2px solid #cbd5e1;
+}
+.moldura-foto figcaption {
+  font-size: 13px;
+  color: #475569;
+  margin-top: 6px;
+}
+.rodape {
+  background-color: #0b2545;
+  color: #ffffff;
+  text-align: center;
+  padding: 20px;
+  font-size: 14px;
+}
+
+.rodape a {
+  color: #d4af37;
+  font-weight: bold;
+  text-decoration: none;
+}
+@media (max-width: 650px) {
+  .grade-dupla {
+    grid-template-columns: 1fr;
+  }
+}
